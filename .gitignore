@@ -1,0 +1,21 @@
+# Local Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Dependency Directories
+node_modules/
+jspm_packages/
+
+# System Files
+.DS_Store
+Thumbs.db
+*.log
+
+# Project Specific
+.vscode/
+.gemini/
+.idea/
+*.tmp
